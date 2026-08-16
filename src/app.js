@@ -19,7 +19,16 @@ const PORT = 9090
 
 ConnectDatabse()
 
+app.get("/", (req, res) => {
+    res.status(200).json({
+        success: true,
+        message: "Server is running successfully 🚀"
+    });
+});
+
 app.use("/api/v1/todo",todoRoute)
+
+
 
 
 app.listen(PORT,()=>{
